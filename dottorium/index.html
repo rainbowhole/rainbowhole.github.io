@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>dottorium</title>
+<meta name="description" content="cute apps & sometimes drawings">
+<meta property="og:title" content="dottorium">
+<meta property="og:description" content="cute apps & sometimes drawings">
+<meta property="og:image" content="https://rainbowhole.github.io/dottorium/share.jpg">
+<meta name="theme-color" content="#62f785">
+<link rel="icon" href="share.jpg">
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@500,800&display=swap">
+<style>
+:root{color-scheme:light;--green:#62f785;--ink:#161616;--paper:#fff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--green);color:var(--ink);font:500 17px/1.45 "Cabinet Grotesk","Apple SD Gothic Neo",system-ui,sans-serif}
+main{max-width:480px;margin:auto;padding:0 18px calc(36px + env(safe-area-inset-bottom,0px))}
+header{text-align:center}
+.cat{display:block;width:min(66%,270px);height:auto;margin:0 auto;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+h1,h2,nav a,.mail{font-weight:800}
+h1{margin:0;font-size:42px;line-height:1}
+header p{margin:6px 0 22px}
+section{display:grid;grid-template-columns:68px 1fr;gap:4px 14px;align-items:center;background:var(--paper);border-radius:8px;padding:16px;margin-bottom:14px}
+section img{width:68px;height:68px;border-radius:8px;box-shadow:0 2px 8px #0002}
+h2{margin:0;font-size:24px;line-height:1.1}
+section p{margin:2px 0 0;font-size:16px}
+nav{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+a{color:inherit}
+nav a,.mail{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:6px;text-decoration:none;background:#fff}
+.mail{border-radius:8px;flex-direction:column;background:var(--paper);padding:10px 16px;text-align:center;overflow-wrap:anywhere}
+.mail span{font-size:15px;font-weight:500}
+nav a{border:2px solid #2fc25b;color:#11602b}
+@media(hover:hover){nav a:hover{background:#1c9d46;border-color:#1c9d46;color:#fff}}
+nav a:active{background:#1c9d46;border-color:#1c9d46;color:#fff}
+a:focus-visible{outline:3px solid #1b4fff;outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+<header>
+<img class="cat" src="cat.jpg" alt="A white cat holding a big yellow star" width="760" height="920">
+<h1>dottorium</h1>
+<p>cute apps &amp; sometimes drawings</p>
+</header>
+<section>
+<img src="todough.png" alt="" width="256" height="256">
+<div><h2>ToDough</h2><p>a cat bakery to-do list</p></div>
+<nav aria-label="ToDough">
+<a href="https://apps.apple.com/app/id6801310403">iPhone</a>
+<a href="https://play.google.com/store/apps/details?id=com.rainbowhole.todough">Android</a>
+</nav>
+</section>
+<section>
+<img src="belucky.png" alt="" width="256" height="256">
+<div><h2>Be Lucky</h2><p>a little daily motivation</p></div>
+<nav aria-label="Be Lucky">
+<a href="https://apps.apple.com/app/id6761321009">iPhone</a>
+<a href="https://play.google.com/store/apps/details?id=com.piyoticon.belucky">Android</a>
+</nav>
+</section>
+<a class="mail" href="mailto:dottorium@gmail.com"><span>inquiries &amp; collabs</span>dottorium@gmail.com</a>
+</main>
+</body>
+</html>
